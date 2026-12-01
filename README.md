@@ -1,8 +1,8 @@
 ### emrecan turgul
 
-backend developer. c# / .net. clean, testable, shipped.
+i build backends.
 
-`asp.net core` `ef core` `sql server` `angular` `docker`
+`c#` `sql` `docker` `angular`
 <!--
 proje bitince buraya ekle:
 - **[proje adı](repo linki)** — bir cümle · [live](canlı link)
